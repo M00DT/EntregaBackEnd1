@@ -1,0 +1,11 @@
+<h1>Productos</h1>
+<ul>
+  {{#each productos}}
+    <li>
+      <strong>#{{this.id}} {{this.title}}</strong> — ${{this.price}} — stock: {{this.stock}}
+    </li>
+  {{/each}}
+  {{^productos}}
+    <li>No hay productos todavía.</li>
+  {{/productos}}
+</ul>
